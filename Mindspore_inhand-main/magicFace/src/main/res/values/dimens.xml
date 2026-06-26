@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="sticker_item_size">72dp</dimen>
+    <dimen name="sticker_image_size">60dp</dimen>
+    <dimen name="bottom_bar_height">120dp</dimen>
+    <dimen name="capture_button_size">72dp</dimen>
+    <dimen name="capture_ring_thickness">5dp</dimen>
+    <dimen name="switch_button_size">48dp</dimen>
+    <dimen name="switch_button_margin">16dp</dimen>
+</resources>

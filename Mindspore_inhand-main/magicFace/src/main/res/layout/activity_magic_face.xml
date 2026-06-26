@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/black">
+
+    <!-- 相机预览 -->
+    <androidx.camera.view.PreviewView
+        android:id="@+id/previewView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- AR叠加层 -->
+    <com.ai.magicface.ui.overlay.ArOverlayView
+        android:id="@+id/arOverlayView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- 顶部标题 -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="48dp"
+        android:text="@string/app_name"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:shadowColor="#80000000"
+        android:shadowDx="1"
+        android:shadowDy="1"
+        android:shadowRadius="3" />
+
+    <!-- 切换摄像头按钮 -->
+    <ImageButton
+        android:id="@+id/btnSwitchCamera"
+        android:layout_width="@dimen/switch_button_size"
+        android:layout_height="@dimen/switch_button_size"
+        android:layout_gravity="top|end"
+        android:layout_marginTop="@dimen/switch_button_margin"
+        android:layout_marginEnd="@dimen/switch_button_margin"
+        android:src="@drawable/ic_switch_camera"
+        android:background="@drawable/bg_switch_button"
+        android:contentDescription="@string/switch_camera"
+        android:scaleType="centerInside" />
+
+    <!-- 底部控制栏 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:orientation="vertical"
+        android:paddingBottom="16dp">
+
+        <!-- 贴纸选择 RecyclerView -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvStickers"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:background="@color/colorOverlay"
+            android:orientation="horizontal"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp" />
+
+        <!-- 拍照按钮区域 -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp">
+
+            <ImageButton
+                android:id="@+id/btnCapture"
+                android:layout_width="@dimen/capture_button_size"
+                android:layout_height="@dimen/capture_button_size"
+                android:layout_gravity="center"
+                android:src="@drawable/bg_capture_button"
+                android:background="@android:color/transparent"
+                android:contentDescription="@string/capture"
+                android:scaleType="fitCenter" />
+        </FrameLayout>
+    </LinearLayout>
+
+</FrameLayout>

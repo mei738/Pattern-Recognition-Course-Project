@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI魔法相机</string>
+    <string name="switch_camera">切换摄像头</string>
+    <string name="capture">拍照</string>
+    <string name="sticker_category_face">面部</string>
+    <string name="sticker_category_hat">头饰</string>
+    <string name="permission_camera_rationale">需要相机权限进行AR拍照</string>
+    <string name="permission_storage_rationale">需要存储权限保存照片</string>
+    <string name="photo_saved">照片已保存</string>
+    <string name="photo_save_failed">照片保存失败</string>
+
+    <!-- 贴纸名称 -->
+    <string name="sticker_cat_ears">猫耳朵</string>
+    <string name="sticker_dog_nose">狗狗鼻</string>
+    <string name="sticker_glasses">墨镜</string>
+    <string name="sticker_crown">皇冠</string>
+    <string name="sticker_rabbit_ears">兔耳朵</string>
+    <string name="sticker_mustache">胡子</string>
+    <string name="sticker_heart_eyes">爱心眼</string>
+    <string name="sticker_butterfly_mask">蝴蝶面具</string>
+</resources>
